@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+backend/venv/
+venv/
+.env
+
+# Build outputs
+frontend/dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# OS
+Thumbs.db

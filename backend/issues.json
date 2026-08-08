@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Broken streetlight near Block C",
+    "description": "Streetlight has been off for a week, unsafe at night.",
+    "category": "infrastructure",
+    "status": "open",
+    "reported_by": "anonymous",
+    "created_at": "2026-08-08T10:00:00"
+  },
+  {
+    "id": 2,
+    "title": "Water leakage in Library 2nd floor restroom",
+    "description": "Pipe leaking under the main sink causing slippery floor.",
+    "category": "water",
+    "status": "in_progress",
+    "reported_by": "Campus Eco Club",
+    "created_at": "2026-08-08T11:15:00"
+  },
+  {
+    "id": 3,
+    "title": "Wi-Fi router offline in Science Hall Lab 4",
+    "description": "No internet connection for the last 2 hours during lab session.",
+    "category": "internet",
+    "status": "resolved",
+    "reported_by": "Prof. Davis",
+    "created_at": "2026-08-08T09:30:00"
+  },
+  {
+    "id": 4,
+    "title": "Internet Connection Frequently Disconnecting",
+    "description": "Internet connection is frequently disconnecting and the speed is very slow. Please check and fix the network issue.",
+    "category": "internet",
+    "status": "in_progress",
+    "reported_by": "Mohammed Zakki Adnaan",
+    "created_at": "2026-08-08T16:49:10"
+  }
+]
