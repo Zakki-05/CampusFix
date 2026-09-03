@@ -4,7 +4,7 @@
     "title": "Broken streetlight near Block C",
     "description": "Streetlight has been off for a week, unsafe at night.",
     "category": "infrastructure",
-    "status": "open",
+    "status": "in_progress",
     "reported_by": "anonymous",
     "created_at": "2026-08-08T10:00:00"
   },
@@ -34,5 +34,23 @@
     "status": "in_progress",
     "reported_by": "Mohammed Zakki Adnaan",
     "created_at": "2026-08-08T16:49:10"
+  },
+  {
+    "id": 5,
+    "title": "broken classroome light LB 303",
+    "description": "in the class roome LB 303 broken the class light",
+    "category": "electricity",
+    "status": "open",
+    "reported_by": "Class CR",
+    "created_at": "2026-08-08T18:07:41"
+  },
+  {
+    "id": 6,
+    "title": "broken classroome light LB 303",
+    "description": "broken classroome light LB 303",
+    "category": "infrastructure",
+    "status": "open",
+    "reported_by": "anonymous",
+    "created_at": "2026-08-08T18:16:59"
   }
 ]
